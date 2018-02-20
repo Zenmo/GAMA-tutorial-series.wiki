@@ -5,4 +5,4 @@ High-level and Intuitive Agent-based language: Write your models easily using GA
 **GIS and Data-Driven models:** Instantiate agents from any dataset, including GIS data, and execute large-scale simulations (up to millions of agents).
 **Declarative user interface: **Declare interfaces supporting deep inspections on agents, user-controlled action panels, multi-layer 2D/3D displays & agent aspects.
 
-Its latest version, 1.7, can be freely downloaded or built from source and comes pre-loaded with several models, [tutorials and online documentation](https://gama-platform.github.io/wiki/Home). 
+Its latest version, 1.7, can be [freely downloaded](http://gama-platform.org/) or built from source and comes pre-loaded with several models, tutorials and online documentation. 
