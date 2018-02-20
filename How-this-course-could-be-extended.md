@@ -1,6 +1,6 @@
 This GAMA course is the start of a complete YouTube course that will enable new users of GAMA to get familiar with the program and to be able to make their own GAMA models. There are a lot of opportunities to extend this course with new material. Below you find a list of subjects that can be targeted with YouTube tutorials.
 
-## PROPOSED VIDEOS
+### PROPOSED VIDEOS
 1.	How to combine models using the import statement in GAMA
 2.	How to define a bar graph in your GAMA experiment
 3.	How to define a grid species in GAMA
