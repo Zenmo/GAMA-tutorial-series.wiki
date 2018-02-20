@@ -3,10 +3,4 @@ So are you convinced agent-based modelling is the way to go for you? Well, then 
 ### **Getting started with GAMA**
 (https://youtu.be/fIpNYH_BSrQ)
 
-In the video, I talk about Predator-PreyPrey and the Road Traffic tutorials. You can find instructions for these tutorials on the GAMA GitHub website. Documentation can be found on the same website. There is also an Index of GAML keywords that you can use to find your GAMA statements and built-in functions.
-
-[**Predator Prey tutorial**](https://gama-platform.github.io/wiki/PredatorPrey)
-
-[**Road Traffic tutorial**](https://gama-platform.github.io/wiki/RoadTrafficModel)
-
-[**GAMA keyword INDEX**](https://gama-platform.github.io/wiki/Index)
+In the video, I talk about [Predator-PreyPrey](https://gama-platform.github.io/wiki/PredatorPrey) and the [Road Traffic](https://gama-platform.github.io/wiki/RoadTrafficModel) tutorials that you can find in these links. Documentation can be found on the same website. There is also an [INDEX](https://gama-platform.github.io/wiki/Index) of GAML keywords that you can use to find your GAMA statements and built-in functions.
